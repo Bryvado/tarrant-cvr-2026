@@ -25,8 +25,3 @@ sheets that cannot be linked to each other.
 Ticket-splitting outputs: a sheet-by-contest party matrix and contest-level
 crossover rates. Party is inferred from co-voting with the U.S. Senate race;
 it is not recorded in the source data.
-
-## notebooks
-
-The Colab notebook holding `tarrant_cvr_build.py`, `tarrant_cvr_splitting.py`
-and `tarrant_cvr_publish.py`.
